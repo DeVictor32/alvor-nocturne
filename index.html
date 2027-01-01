@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOCTURNE — Bar privé & cocktails, Bruxelles</title>
+<meta name="description" content="Nocturne — barman privé à Bruxelles. Cocktails signature, bar à domicile et soirées privées.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <a class="brand" href="#top">NOCTURNE</a>
+  <nav class="main-nav" id="mainNav"></nav>
+  <div class="header-actions">
+    <span class="open-pill" id="openPill"></span>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button class="lang-btn is-active" data-lang="fr" type="button">FR</button>
+      <span class="lang-sep">|</span>
+      <button class="lang-btn" data-lang="en" type="button">EN</button>
+    </div>
+    <a class="btn btn-small" id="headerBook" href="#reserver"></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <img class="hero-photo" id="heroPhoto" src="" alt="Nocturne — barman privé">
+    <div class="hero-veil"></div>
+    <div class="hero-inner">
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 class="hero-name">NOCTURNE</h1>
+      <p class="hero-line" id="heroLine"></p>
+      <div class="hero-actions">
+        <a class="btn" id="heroBook" href="#reserver"></a>
+        <a class="btn btn-ghost" id="heroMenu" href="#carte"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROOF STRIP ================= -->
+  <section class="proof">
+    <ul class="proof-list" id="proofList"></ul>
+  </section>
+
+  <!-- ================= SIGNATURE ================= -->
+  <section class="signature" id="signature">
+    <div class="signature-photo">
+      <div class="arch">
+        <img id="signaturePhoto" src="" alt="Nocturne — cocktail signature">
+      </div>
+    </div>
+    <div class="signature-text">
+      <p class="eyebrow" id="signatureEyebrow"></p>
+      <h2 class="section-title" id="signatureName"></h2>
+      <p class="section-body" id="signatureBody"></p>
+      <div class="signature-meta">
+        <span class="signature-price" id="signaturePrice"></span>
+        <span class="signature-detail" id="signatureDetail"></span>
+      </div>
+      <div class="tag-row" id="signatureTags"></div>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+<section class="menu" id="carte">
+  <div class="menu-head">
+    <p class="eyebrow" id="menuEyebrow"></p>
+    <h2 class="section-title" id="menuTitle"></h2>
+    <p class="section-body" id="menuBody"></p>
+  </div>
+  <div class="menu-filters" id="menuFilters"></div>
+  <div class="menu-list" id="menuList"></div>
+  <p class="menu-note" id="menuNote"></p>
+</section>
+
+<!-- ================= PRIVATE BAR ================= -->
+<section class="prive" id="prive">
+  <div class="prive-head">
+    <p class="eyebrow" id="priveEyebrow"></p>
+    <h2 class="section-title" id="priveTitle"></h2>
+    <p class="section-body" id="priveBody"></p>
+  </div>
+  <div class="guest-block">
+    <div class="guest-top">
+      <span class="guest-label" id="guestLabel"></span>
+      <span class="guest-count"><strong id="guestCount">40</strong> <span id="guestWord"></span></span>
+    </div>
+    <input type="range" id="guestRange" min="10" max="150" step="5" value="40">
+    <p class="guest-hint" id="guestHint"></p>
+  </div>
+  <div class="package-grid" id="packageGrid"></div>
+  <ul class="prive-facts" id="priveFacts"></ul>
+</section>
+
+<!-- ================= EVENTS ================= -->
+<section class="events" id="soirees">
+  <div class="events-head">
+    <p class="eyebrow" id="eventsEyebrow"></p>
+    <h2 class="section-title" id="eventsTitle"></h2>
+  </div>
+  <div class="events-list" id="eventsList"></div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="gallery" id="galerie">
+  <div class="gallery-grid" id="galleryGrid"></div>
+</section>
+
+<!-- ================= WORDS ================= -->
+<section class="words" id="mots">
+  <div class="words-list" id="wordsList"></div>
+</section>
+
+<!-- ================= BOOKING ================= -->
+<section class="booking" id="reserver">
+  <div class="booking-head">
+    <p class="eyebrow" id="bookingEyebrow"></p>
+    <h2 class="section-title" id="bookingTitle"></h2>
+    <p class="section-body" id="bookingBody"></p>
+  </div>
+  <div class="booking-links" id="bookingLinks"></div>
+  <p class="booking-or" id="bookingOr"></p>
+  <form class="booking-form" id="bookingForm">
+    <label>
+      <span id="labelName"></span>
+      <input type="text" id="fieldName" required>
+    </label>
+    <label>
+      <span id="labelDate"></span>
+      <input type="date" id="fieldDate" required>
+    </label>
+    <label>
+      <span id="labelGuests"></span>
+      <input type="number" id="fieldGuests" min="1" max="300">
+    </label>
+    <label class="form-wide">
+      <span id="labelNote"></span>
+      <textarea id="fieldNote" rows="3"></textarea>
+    </label>
+    <button class="btn form-submit" id="formSubmit" type="submit"></button>
+    <p class="form-note" id="formNote"></p>
+  </form>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+<p class="footer-name" id="footerName">NOCTURNE</p>
+<p class="footer-line" id="footerLine"></p>
+<p class="footer-legal" id="footerLegal"></p>
+<p class="footer-drink" id="footerDrink"></p>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
